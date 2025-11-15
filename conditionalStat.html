@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="conditionalStat.js">
+    </script>
+</head>
+
+<body>
+    <form>
+        <!-- Ex:1 on if-else -->
+        <label>Enter a Number:</label>
+        <input type="text" id="num" /><br><br>
+        <button onClick="evenOrOdd()">Even/Odd</button> <br><br>
+
+        <!-- Ex:2 on if-else -->
+        <br>
+        <label> Enter User Name:</label>
+        <input type="text" id="uname" /><br><br>
+        <label> Enter Password: </label>
+        <input type="password" id="pwd" /> <br><br>
+        <button onClick="login()"> Login</button>
+
+        <!-- Ex:1 on else-if  -->
+        <br><br><br>
+        <label>Enter any number:</label>
+        <input type="number" id="n1" /><br><br>
+        <button onClick="checkNumber()"> +ve/-ve/0 </button>
+
+        <!-- Ex:2 on else-if  -->
+        <br><br><br>
+        <label>Enter City Name:</label>
+        <input type="text" id="city" /><br><br>
+        <button onClick="visit()"> visit </button>
+
+        <!-- Ex:1 on Switch -- using "onChange()" event  -->
+        <br>
+        <h1>Select your Breakfast</h1>
+        <select onChange="orderTiffin()" id="item">
+            <option> - Select - </option>
+            <option value="1"> Idly </option>
+            <option value="2"> Dosa </option>
+            <option value="3"> Puri </option>
+            <option value="4"> Uttappam </option>
+            <option value="5"> Vada </option>
+            <option> Biryani </option>
+        </select>
+        <h3 id="order"></h3>
+
+        <!-- Ex:2 on Switch -- using "onChange()" event  -->
+        <br>
+        <h1>Select your Quiz Level </h1>
+        <select onChange="quizLevel()" id="level">
+            <option> - Select - </option>
+            <option value="Easy"> Level-1 </option>
+            <option value="Medium"> Level-2 </option>
+            <option value="Hard"> Level-3 </option>
+            <option> Level-4 </option>
+        </select>
+        <h3 id="result"></h3>
+
+    </form>
+</body>
+
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="project.css">
+    <script src="project.js"></script>
+</head>
+
+<body>
+    <h1>Bi-Directional kanban-Board</h1>
+    <div class="heading">
+        <select id="taskDropdown">
+            <option value="">Select Task</option>
+            <option value="Design UI">Design UI</option>
+            <option value="Develop Feature">Develop Feature</option>
+            <option value="Test Feature">Test Feature</option>
+            <option value="Fix Bug">Fix Bug</option>
+        </select>
+        <button id="btn" onclick="addTaskFromDropdown()">Add Task</button>
+    </div>
+    <div class="kanban-board">
+        <div class="column" id="todo">
+            <h2>To Do</h2>
+            <div class="task-list"></div>
+        </div>
+
+        <div class="column" id="inprogress">
+            <h2>In Progress</h2>
+            <div class="task-list"></div>
+        </div>
+
+        <div class="column" id="done">
+            <h2>Done</h2>
+            <div class="task-list"></div>
+        </div>
+    </div>
+
+</body>
+
+</html>
